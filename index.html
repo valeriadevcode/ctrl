@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Rutina Segura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login-container">
+  <h1>Introduce tu password</h1>
+  <input type="password" id="password-input" placeholder="Password">
+  <button id="login-btn">Ingresar</button>
+  <p id="login-msg"></p>
+</div>
+
+<div id="main-container" class="hidden">
+  <header>
+    <h1>Mi Rutina de Ejercicio</h1>
+  </header>
+
+  <div class="tabs-container">
+    <button class="tab-btn active" data-tab="rutina">Rutina</button>
+    <button class="tab-btn" data-tab="control">Control</button>
+  </div>
+
+  <div id="tab-content">
+    <!-- Contenido de tabs se genera desde JS -->
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

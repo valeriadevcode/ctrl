@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.hidden {
+  display: none;
+}
+
+#login-container {
+  width: 300px;
+  margin: 100px auto;
+  text-align: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+#login-container input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+#login-container button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+header {
+  text-align: center;
+  padding: 20px 0;
+  background-color: #4CAF50;
+  color: white;
+}
+
+.tabs-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  margin: 0 5px;
+  cursor: pointer;
+  border: none;
+  background-color: #ddd;
+  border-radius: 5px 5px 0 0;
+}
+
+.tab-btn.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.day-section {
+  margin: 20px;
+  background: #81C784; /* Verde medio, similar al header pero más claro */
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  color: #fff; /* Texto en blanco para contraste */
+}
+
+.day-header {
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #ffffff; /* blanco */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 10px;
+  background-color: #ffffff; /* Fondo blanco para las tablas */
+  color: #000;
+}
+
+table, th, td {
+  border: 1px solid #ccc;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+.instructions {
+  max-width: 400px;
+}
+
+#control-table input[type="number"], 
+#control-table input[type="date"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#control-table {
+  background-color: #81C784; /* Fondo distinto para control */
+  border-radius: 8px;
+  padding: 5px;
+}
